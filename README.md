@@ -41,6 +41,14 @@ A block plugin that gives users a method to mark pages as bookmarks/favourites f
 3. Go to Site Administrator > Notification
 4. Install the plugin
 
+## Moodle Marketplace releases
+
+1. Bump the numeric build in `version.php` and set `$plugin->release = '5.1.1';`, using the actual release number.
+2. Merge the version update into `main` after CI passes. Publish a GitHub Release from that commit with the matching tag, for example `v5.1.1`.
+3. Check the **Release to Moodle Marketplace** workflow and confirm the new version on the [User Favorites Marketplace listing](https://marketplace.moodle.com/plugins/block_user_favorites/versions).
+
+The workflow uses the `MOODLE_MARKETPLACE_TOKEN` Actions secret and takes its release notes from the GitHub Release. To retry a failed submission, run the workflow manually with the existing tag.
+
 ## Security
 
 If you discover any security related issues, please email [luuk@ldesignmedia.nl](mailto:luuk@ldesignmedia.nl) instead of using the issue tracker.
