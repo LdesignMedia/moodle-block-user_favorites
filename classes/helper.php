@@ -63,6 +63,8 @@ class helper {
         ]);
 
         foreach ($rs as $row) {
+            // Legacy preferences hold PHP-serialized arrays. Object instantiation is disabled.
+            // phpcs:ignore moodle.PHP.ForbiddenFunctions.Found
             $favorites = unserialize($row->value, ['allowed_classes' => false]);
 
             if (empty($favorites)) {
