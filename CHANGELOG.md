@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 5.3.0 (2026120501)
+- Tested and verified on Moodle 5.3
+- Fixed the block on Moodle 5.3 by replacing the removed `core/modal_factory` with `core/modal_save_cancel`
+- Added Behat tests for adding, renaming and deleting favourites
+- Updated supported version range to Moodle 4.3 - 5.3
+
 ## 5.1.1 (2026120500)
 - Rebuilt the JavaScript module so it is registered as `block_user_favorites/favorites`
 - Fixed Moodle code checker errors
