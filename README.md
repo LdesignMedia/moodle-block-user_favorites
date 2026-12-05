@@ -9,15 +9,16 @@ A block plugin that gives users a method to mark pages as bookmarks/favourites f
 
 * Author: Luuk Verhoeven, [ldesignmedia.nl](https://ldesignmedia.nl/)
 * Author: Gemma Lesterhuis, [LTNC B.V.](https://ltnc.nl/)
-* Min. required: Moodle 4.2
+* Min. required: Moodle 4.3
 * Supports PHP: 8.1+
 
-![Moodle402](https://img.shields.io/badge/moodle-4.2-F98012.svg?logo=moodle)
 ![Moodle403](https://img.shields.io/badge/moodle-4.3-F98012.svg?logo=moodle)
 ![Moodle404](https://img.shields.io/badge/moodle-4.4-F98012.svg?logo=moodle)
 ![Moodle405](https://img.shields.io/badge/moodle-4.5-F98012.svg?logo=moodle)
 ![Moodle500](https://img.shields.io/badge/moodle-5.0-F98012.svg?logo=moodle)
 ![Moodle501](https://img.shields.io/badge/moodle-5.1-F98012.svg?logo=moodle)
+![Moodle502](https://img.shields.io/badge/moodle-5.2-F98012.svg?logo=moodle)
+![Moodle503](https://img.shields.io/badge/moodle-5.3-F98012.svg?logo=moodle)
 
 ![PHP81](https://img.shields.io/badge/PHP-8.1-777BB4.svg?logo=php)
 ![PHP82](https://img.shields.io/badge/PHP-8.2-777BB4.svg?logo=php)
@@ -43,8 +44,8 @@ A block plugin that gives users a method to mark pages as bookmarks/favourites f
 
 ## Moodle Marketplace releases
 
-1. Bump the numeric build in `version.php` and set `$plugin->release = '5.1.1';`, using the actual release number.
-2. Merge the version update into `main` after CI passes. Publish a GitHub Release from that commit with the matching tag, for example `v5.1.1`.
+1. Bump the numeric build in `version.php` and set `$plugin->release = '5.3.0';`, using the actual release number.
+2. Merge the version update into `main` after CI passes. Publish a GitHub Release from that commit with the matching tag, for example `v5.3.0`.
 3. Check the **Release to Moodle Marketplace** workflow and confirm the new version on the [User Favorites Marketplace listing](https://marketplace.moodle.com/plugins/block_user_favorites/versions).
 
 The workflow uses the `MOODLE_MARKETPLACE_TOKEN` Actions secret and takes its release notes from the GitHub Release. To retry a failed submission, run the workflow manually with the existing tag.

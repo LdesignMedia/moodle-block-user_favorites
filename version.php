@@ -26,9 +26,9 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$plugin->version = 2026120500;
-$plugin->requires = 2023042401;
+$plugin->version = 2026120501;
+$plugin->requires = 2023100900;
 $plugin->component = 'block_user_favorites';
-$plugin->release = '5.1.1';
+$plugin->release = '5.3.0';
 $plugin->maturity = MATURITY_STABLE;
-$plugin->supported = [402, 501];
+$plugin->supported = [403, 503];
