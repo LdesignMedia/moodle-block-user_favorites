@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 5.1.1 (2026120500)
+- Rebuilt the JavaScript module so it is registered as `block_user_favorites/favorites`
+- Fixed Moodle code checker errors
+- Releases are now published to the Moodle Marketplace from GitHub Releases
+
 ## 5.1.0 (2026032100)
 - Tested and verified on Moodle 5.1
 - Updated supported version range to Moodle 4.2 - 5.1
